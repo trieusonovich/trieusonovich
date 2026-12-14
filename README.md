@@ -1,6 +1,6 @@
 ### Hi, I'm Nguyen Dinh Trieu
 
-Economics student (Analytical Economics and Econometrics). I work on credit risk, econometrics and forecasting with Python, Excel and Power BI.
+Economics student (Analytical Economics and Econometrics). I work on credit risk, modeling, econometrics and forecasting with Python, Excel and Power BI.
 
 **Risk and finance**
 
