@@ -33,6 +33,8 @@ Portfolio website: https://trieusonovich.github.io/
 |---|---|
 | [Bike sharing demand forecasting](https://github.com/trieusonovich/Project-bike-sharing) | Hourly demand with Random Forest and gradient boosting (R² 0.87-0.90 on a time-based test) |
 | [Web traffic forecasting with KNN](https://github.com/trieusonovich/Project-web-traffic) | Daily users with KNN (R² 0.90), tuned with time-series cross-validation, beats naive baselines |
+| [Forecasting GDP](https://github.com/trieusonovich/GDP-forecasting-ML) | The impressive R² = 0.99 was an artifact of a GNI shortcut, not real predictive power |
+
 
 **Tools:** Python (pandas, NumPy, statsmodels, scikit-learn, SciPy), Excel, Power BI (DAX, Power Query), Gretl
 
