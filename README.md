@@ -2,6 +2,8 @@
 
 Vietnamese economics student in Russia (Analytical Economics & Econometrics). I build Power BI dashboards, econometric and machine learning models, and work on financial risk and forecasting with Python and Excel.
 
+Portfolio website: https://trieusonovich.github.io/
+
 **Power BI case study (full write-up on Notion)**
 
 | Project | What it shows |
