@@ -1,6 +1,6 @@
 ### Hi, welcome to my page. I'm Nguyen Dinh Trieu
 
-Economics student (Analytical Economics and Econometrics). I build Power BI dashboards and work on credit risk, econometrics and forecasting with Python and Excel.
+Vietnamese economics student in Russia (Analytical Economics & Econometrics). I build Power BI dashboards, econometric and machine learning models, and work on financial risk and forecasting with Python and Excel.
 
 **Power BI case study (full write-up on Notion)**
 
